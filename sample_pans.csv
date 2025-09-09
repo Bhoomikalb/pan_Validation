@@ -1,0 +1,11 @@
+Name,PanNumber,Notes
+Alice Sharma,ABCDE1234F,First entry
+Bob Kumar,abcdE1234f,lower/ mixed case
+Chris Rao,AAAPZ9999Z,valid
+Dyna,INVALIDPAN,wrong format
+EmptyRow,,missing pan
+Duplicate,ABCDE1234F,duplicate of Alice
+SpecialChars,AB@DE1234F,contains special char
+ShortLen,ABC1234F,too short
+LongLen,ABCDEx12345F,too long
+NumericStart,123DE1234F,starts with digits
